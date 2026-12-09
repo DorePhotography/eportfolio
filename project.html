@@ -42,7 +42,7 @@
       </div>
       <div class="spec-strip">
         <div><span class="num">&gt;5 °C</span><span class="lbl">marker-to-tire temperature difference</span></div>
-        <div><span class="num">20 m</span><span class="lbl">detection distance, existing FLIR A615</span></div>
+        <div><span class="num">20 m</span><span class="lbl">minimum detection distance</span></div>
         <div><span class="num">3,000 h</span><span class="lbl">minimum marker lifespan</span></div>
         <div><span class="num">&lt;$150</span><span class="lbl">materials cost per tire (CAD)</span></div>
       </div>
@@ -66,13 +66,12 @@
           <p>
             Kal Tire's <b>TireSight</b> system monitors each tire with a thermal camera as trucks drive past
             and flags hot spots, however tires are radially simetrical. When a technician walks up
-            to the truck, there's no way to know <i>where</i> on the (now cooled) tire the flagged spot actually is.
+            to the truck, there's no way to know <i>where</i> on the flagged spot actually is.
           </p>
         </div>
         <div class="callout">
           <b>Our Project:</b> create a small, durable marker on each sidewall that shows up clearly in thermal
-          images. This marker becomes a reference, so a work order can say <i>"damage at 135° from the
-          marker"</i> and the technician can walk straight to it rather than searching blindly with a thermal gun.
+          images and to the naked eye. This marker becomes a reference, so a work order can say <i>"damage at 135° from the marker"</i> and the technician can walk straight to it rather than searching blindly with a thermal gun.
         </div>
       </div>
 
@@ -82,25 +81,25 @@
           <div>
             <div class="flow-row-label">Today</div>
             <div class="flow-row">
-              <div class="flow-step"><b>Truck passes</b><span>FLIR A615 station; truck doesn't stop</span></div>
-              <div class="flow-step"><b>Camera captures</b><span>3–5 tire rotations of thermal video</span></div>
-              <div class="flow-step"><b>Software flags</b><span>hot spots, belt separation, tread</span></div>
+              <div class="flow-step"><b>Truck passes</b><span>TireSight Station; truck doesn't stop</span></div>
+              <div class="flow-step"><b>Camera captures</b><span>Front & rear views via thermal</span></div>
+              <div class="flow-step"><b>Software flags</b><span>hot spots, belt separation, tread damage</span></div>
               <div class="flow-step"><b>Analysts validate</b><span>confirm alert, issue work order</span></div>
-              <div class="flow-step bad"><b>Technician</b><span>no reference point, so the location is lost</span></div>
+              <div class="flow-step bad"><b>Technician</b><span>no reference point, location is often lost</span></div>
             </div>
           </div>
           <div>
             <div class="flow-row-label hot">With a thermal marker</div>
             <div class="flow-row">
-              <div class="flow-step"><b>Truck passes</b><span>FLIR A615 station; truck doesn't stop</span></div>
+              <div class="flow-step"><b>Truck passes</b><span>TireSight station; truck doesn't stop</span></div>
               <div class="flow-step changed"><b>Camera captures</b><span>marker visible in the same video</span></div>
               <div class="flow-step changed"><b>Software flags</b><span>damage + marker in the same frame</span></div>
               <div class="flow-step"><b>Analysts validate</b><span>confirm alert, issue work order</span></div>
-              <div class="flow-step good"><b>Technician</b><span>damage reported as "X° from marker"</span></div>
+              <div class="flow-step good"><b>Technician</b><span>finds damage located "X° from marker"</span></div>
             </div>
           </div>
         </div>
-        <figcaption><b>Figure 1. Where the marker fits.</b> Nothing about the camera stations or the analyst
+        <figcaption><b>Figure 1. The marker's purpose.</b> Nothing about the TireSight stations or the analyst
           workflow changes. The marker adds a fixed angular reference to each tire, which closes the gap
           at the last step, where today the location of the damage is frequently lost.</figcaption>
       </figure>
@@ -116,19 +115,18 @@
         <div class="card">
           <h3><small>Outcome</small>What</h3>
           <p>An agreed scope containing seven measurable, weighted design requirements, signed off by Kal Tire.
-            They are now the benchmark every marker concept will be scored against. Term 2 delivers a
+            These serve as the benchmark for every marker concept to be scored against. Term 2 delivers a
             tested prototype and a final recommendation.</p>
         </div>
         <div class="card">
           <h3><small>Objective</small>Why</h3>
-          <p>Fewer damaged tires sent back into service. Faster, more accurate repairs. Less downtime.
-            And a solution simple and cheap enough to roll out across the ~250 mines Kal Tire serves.</p>
+          <p>Fewer damaged tires sent back into service. Faster, more accurate repairs, less downtime,
+            one solution simple and cheap enough to roll out across Kal Tire's global operations network.</p>
         </div>
         <div class="card">
           <h3><small>Process</small>How</h3>
-          <p>Five structured client meetings, each closing out a work package: scope → specifications →
-            concept → iterations → recommendation. In between: research, a site visit to Kal Tire in
-            Vernon, then prototyping and FLIR camera tests on real tire cross-sections.</p>
+          <p>Five structured client meetings, each closing out a work package: Scope → Specifications →
+            Concept → Iterations → Recommendation. In between: research, site visits with Kal Tire,  prototyping and testing on real tire cross-sections with rear TireSight thermal.</p>
         </div>
       </div>
     </div>
@@ -136,25 +134,23 @@
 
   <!-- ============ MY CONTRIBUTION ============ -->
   <section>
-    <div class="wrap grid grid-2" style="align-items:start">
+    <div class="wrap">
+      <span class="eyebrow">My contribution</span>
+      <h2>Turning tire damage into numbers a team can design around</h2>
+      <div class="grid grid-2" style="align-items:start; margin-top:20px">
       <div>
-        <span class="eyebrow">My contribution</span>
-        <h2>Turning "help us find the damage" into numbers a team can design to</h2>
         <p>
-          A design is only as good as the problem it's solving. My focus has been the front end of the
-          project: making sure that what we build is what Kal Tire actually needs, and that we can prove it.
+          A design is only as good as the constraints that define it. My focus on the front end of this
+          project has been making sure we build a scope that gives Kal Tire value, rather than just recommendation, and then structuring our specificiations so our design delivers just that.
         </p>
         <p>
-          I was <b>external communication lead for Client Meeting #1</b>, where we set the project scope
-          with Kal Tire, and <b>deliverable lead for Client Meeting #2</b>, where we agreed on the design
-          specifications. That meant preparing the questions, running the conversation, and turning
-          what we heard into a structured set of requirements with weights, targets and test methods.
+          As <b>external communication lead for Client Meeting #1</b> and <b>deliverable lead for Client Meeting #2</b>, I wanted to make sure our project started off on the right foot. I wanted Kal Tire to feel like they we're getting professional consulting rather than simply student research. I focused on building repor with our points of contact through the process of building our scope and design specifications. That meant encouraging questions & feedback, and making sure what we heard turned into a structured set of requirements with weights, targets and test methods.
         </p>
       </div>
       <div class="grid" style="gap:14px">
-        <div class="card accent"><h3>Scoped the problem</h3><p class="muted">Defined what's in and out of scope so a six-person team could commit to something deliverable in two terms.</p></div>
-        <div class="card accent"><h3>Structured the specifications</h3><p class="muted">Turned each client need into a requirement with a target, a weight reflecting Kal Tire's priorities, and a test method.</p></div>
-        <div class="card accent"><h3>Made it verifiable</h3><p class="muted">Defined who verifies what, separating what we can test in the lab from what Kal Tire must confirm in the field.</p></div>
+        <div class="card accent"><h3>Defining our Scope</h3><p class="muted">Helped walk our team through what's in and out of scope so we could commit to something deliverable in two terms.</p></div>
+        <div class="card accent"><h3>Structuring the Specifications</h3><p class="muted">Using our ears instead of our hearts to ensure we turn client needs into a set of requirements with targets and weights reflecting Kal Tire's priorities, while ensuring specifications are both testable and measurable</p></div> 
+      </div>
       </div>
     </div>
   </section>
