@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tire Orientation Marker · Capstone</title>
+  <meta name="description" content="ENGR 499 capstone: a passive thermal orientation marker for Kal Tire's TireSight inspection of mining haul truck tires.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="thermal-bar"></div>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html">Noah Doré<span>.</span></a>
+    <nav class="nav">
+      <a href="index.html">About Me</a>
+      <a href="project.html" aria-current="page">Capstone Project</a>
+      <a href="reflection.html">Reflection</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <!-- ============ HERO ============ -->
+  <div class="project-hero">
+    <div class="wrap">
+      <span class="eyebrow">ENGR 499 Capstone · Team I14 · Client: Kal Tire Mining Tire Group</span>
+      <h1>Giving every haul truck tire a thermal "north arrow"</h1>
+      <p class="lead">
+        Designing a passive thermal marker that lets Kal Tire's TireSight cameras report tire damage as
+        an angle from a fixed point, so technicians never miss hot spots on ultra-class mining tires.
+      </p>
+      <div class="meta-row">
+        <div><b>Team</b>6 students: Mechanical, Electrical, Computer</div>
+        <div><b>Advisor</b>Dr. Dean Richert</div>
+        <div><b>Timeline</b>Sept 2026 – Apr 2027</div>
+      </div>
+      <div class="spec-strip">
+        <div><span class="num">&gt;5 °C</span><span class="lbl">marker-to-tire temperature difference</span></div>
+        <div><span class="num">20 m</span><span class="lbl">detection distance, existing FLIR A615</span></div>
+        <div><span class="num">3,000 h</span><span class="lbl">minimum marker lifespan</span></div>
+        <div><span class="num">&lt;$150</span><span class="lbl">materials cost per tire (CAD)</span></div>
+      </div>
+    </div>
+    <span class="photo-credit">Photo: Kal Tire</span>
+    <div class="thermal-bar"></div>
+  </div>
+
+  <!-- ============ PLAIN-LANGUAGE PROBLEM ============ -->
+  <section>
+    <div class="wrap">
+      <span class="eyebrow">The problem</span>
+      <h2>The camera sees the damage. The technician can't find it.</h2>
+      <div class="grid grid-2" style="margin-top:20px; align-items:start">
+        <div>
+          <p>
+            A single haul truck tire can stand nearly 12 feet tall, and tires are among a mine's
+            <b>top five operating costs</b>. Heat builds up inside a damaged tire, and if the damage goes unchecked, the tire can fail violently. Debris from an exploding ultra-class tire can travel up to
+            900 feet.
+          </p>
+          <p>
+            Kal Tire's <b>TireSight</b> system monitors each tire with a thermal camera as trucks drive past
+            and flags hot spots, however tires are radially simetrical. When a technician walks up
+            to the truck, there's no way to know <i>where</i> on the (now cooled) tire the flagged spot actually is.
+          </p>
+        </div>
+        <div class="callout">
+          <b>Our Project:</b> create a small, durable marker on each sidewall that shows up clearly in thermal
+          images. This marker becomes a reference, so a work order can say <i>"damage at 135° from the
+          marker"</i> and the technician can walk straight to it rather than searching blindly with a thermal gun.
+        </div>
+      </div>
+
+      <!-- Workflow diagram (HTML version of report Figure 1) -->
+      <figure class="figure-card" style="margin-top:32px">
+        <div class="flow">
+          <div>
+            <div class="flow-row-label">Today</div>
+            <div class="flow-row">
+              <div class="flow-step"><b>Truck passes</b><span>FLIR A615 station; truck doesn't stop</span></div>
+              <div class="flow-step"><b>Camera captures</b><span>3–5 tire rotations of thermal video</span></div>
+              <div class="flow-step"><b>Software flags</b><span>hot spots, belt separation, tread</span></div>
+              <div class="flow-step"><b>Analysts validate</b><span>confirm alert, issue work order</span></div>
+              <div class="flow-step bad"><b>Technician</b><span>no reference point, so the location is lost</span></div>
+            </div>
+          </div>
+          <div>
+            <div class="flow-row-label hot">With a thermal marker</div>
+            <div class="flow-row">
+              <div class="flow-step"><b>Truck passes</b><span>FLIR A615 station; truck doesn't stop</span></div>
+              <div class="flow-step changed"><b>Camera captures</b><span>marker visible in the same video</span></div>
+              <div class="flow-step changed"><b>Software flags</b><span>damage + marker in the same frame</span></div>
+              <div class="flow-step"><b>Analysts validate</b><span>confirm alert, issue work order</span></div>
+              <div class="flow-step good"><b>Technician</b><span>damage reported as "X° from marker"</span></div>
+            </div>
+          </div>
+        </div>
+        <figcaption><b>Figure 1. Where the marker fits.</b> Nothing about the camera stations or the analyst
+          workflow changes. The marker adds a fixed angular reference to each tire, which closes the gap
+          at the last step, where today the location of the damage is frequently lost.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ============ WHAT / WHY / HOW ============ -->
+  <section class="wwh">
+    <div class="wrap">
+      <span class="eyebrow">Project at a glance</span>
+      <h2>What we did, why, and how</h2>
+      <div class="grid grid-3" style="margin-top:24px">
+        <div class="card">
+          <h3><small>Outcome</small>What</h3>
+          <p>An agreed scope containing seven measurable, weighted design requirements, signed off by Kal Tire.
+            They are now the benchmark every marker concept will be scored against. Term 2 delivers a
+            tested prototype and a final recommendation.</p>
+        </div>
+        <div class="card">
+          <h3><small>Objective</small>Why</h3>
+          <p>Fewer damaged tires sent back into service. Faster, more accurate repairs. Less downtime.
+            And a solution simple and cheap enough to roll out across the ~250 mines Kal Tire serves.</p>
+        </div>
+        <div class="card">
+          <h3><small>Process</small>How</h3>
+          <p>Five structured client meetings, each closing out a work package: scope → specifications →
+            concept → iterations → recommendation. In between: research, a site visit to Kal Tire in
+            Vernon, then prototyping and FLIR camera tests on real tire cross-sections.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ MY CONTRIBUTION ============ -->
+  <section>
+    <div class="wrap grid grid-2" style="align-items:start">
+      <div>
+        <span class="eyebrow">My contribution</span>
+        <h2>Turning "help us find the damage" into numbers a team can design to</h2>
+        <p>
+          A design is only as good as the problem it's solving. My focus has been the front end of the
+          project: making sure that what we build is what Kal Tire actually needs, and that we can prove it.
+        </p>
+        <p>
+          I was <b>external communication lead for Client Meeting #1</b>, where we set the project scope
+          with Kal Tire, and <b>deliverable lead for Client Meeting #2</b>, where we agreed on the design
+          specifications. That meant preparing the questions, running the conversation, and turning
+          what we heard into a structured set of requirements with weights, targets and test methods.
+        </p>
+      </div>
+      <div class="grid" style="gap:14px">
+        <div class="card accent"><h3>Scoped the problem</h3><p class="muted">Defined what's in and out of scope so a six-person team could commit to something deliverable in two terms.</p></div>
+        <div class="card accent"><h3>Structured the specifications</h3><p class="muted">Turned each client need into a requirement with a target, a weight reflecting Kal Tire's priorities, and a test method.</p></div>
+        <div class="card accent"><h3>Made it verifiable</h3><p class="muted">Defined who verifies what, separating what we can test in the lab from what Kal Tire must confirm in the field.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ EVOLUTION ============ -->
+  <section>
+    <div class="wrap">
+      <span class="eyebrow">How the design evolved</span>
+      <h2>From an open question to a measurable target</h2>
+      <p class="lead">Each client meeting narrowed the design space. Orange stages are complete. Blue stages are planned for Term 2.</p>
+      <div class="grid grid-2" style="margin-top:20px; gap:28px">
+        <p style="margin:0">
+          We started with a broad question: how do you find a hot spot on a tire that looks the same all
+          the way around? At <b>Client Meeting #1</b> we agreed with Kal Tire on a passive, field-installable
+          marker that works on tires already in service, with no changes to the TireSight software or the
+          tire itself.
+        </p>
+        <p style="margin:0">
+          At <b>Client Meeting #2</b> each of Kal Tire's needs became a measurable requirement with a weight
+          and a test. Their key call was that reliable detection matters more than lifespan, so temperature
+          differential and detection distance carry half the score. Peer review then pushed us to state who
+          verifies each requirement: what we prove in the lab, and what Kal Tire confirms in the field.
+        </p>
+      </div>
+
+      <figure class="figure-card funnel" style="margin-top:28px">
+        <svg viewBox="0 0 1000 300" role="img" aria-label="Funnel showing the design space narrowing from a broad need to a single prototype">
+          <defs>
+            <linearGradient id="fg" x1="0" x2="1">
+              <stop offset="0" stop-color="#c45100" stop-opacity=".18"/>
+              <stop offset=".62" stop-color="#c45100" stop-opacity=".18"/>
+              <stop offset=".62" stop-color="#3e7cb1" stop-opacity=".16"/>
+              <stop offset="1" stop-color="#3e7cb1" stop-opacity=".16"/>
+            </linearGradient>
+          </defs>
+          <path d="M0,20 L1000,120 L1000,180 L0,280 Z" fill="url(#fg)"/>
+          <g font-family="IBM Plex Sans, sans-serif" text-anchor="middle">
+            <g>
+              <line x1="100" y1="33" x2="100" y2="128" stroke="#c45100" stroke-width="2"/>
+              <text x="100" y="150" font-size="15" font-weight="700" fill="#1b1d21">Broad need</text>
+              <text x="100" y="170" font-size="12" fill="#5d6168">locate flagged</text>
+              <text x="100" y="185" font-size="12" fill="#5d6168">damage on tire</text>
+            </g>
+            <g>
+              <line x1="310" y1="54" x2="310" y2="128" stroke="#c45100" stroke-width="2"/>
+              <text x="310" y="150" font-size="15" font-weight="700" fill="#1b1d21">Scoped · CM1</text>
+              <text x="310" y="170" font-size="12" fill="#5d6168">passive marker:</text>
+              <text x="310" y="185" font-size="12" fill="#5d6168">material, shape, tests</text>
+            </g>
+            <g>
+              <line x1="510" y1="74" x2="510" y2="128" stroke="#c45100" stroke-width="2"/>
+              <text x="510" y="150" font-size="15" font-weight="700" fill="#1b1d21">Specified · CM2</text>
+              <text x="510" y="170" font-size="12" fill="#5d6168">7 requirements,</text>
+              <text x="510" y="185" font-size="12" fill="#5d6168">weighted by client</text>
+            </g>
+            <g>
+              <line x1="700" y1="93" x2="700" y2="128" stroke="#3e7cb1" stroke-width="2" stroke-dasharray="5 4"/>
+              <text x="700" y="150" font-size="15" font-weight="700" fill="#1b1d21">Concept · CM3</text>
+              <text x="700" y="170" font-size="12" fill="#5d6168">patch / paint /</text>
+              <text x="700" y="185" font-size="12" fill="#5d6168">engraving → 1</text>
+            </g>
+            <g>
+              <line x1="890" y1="112" x2="890" y2="128" stroke="#3e7cb1" stroke-width="2" stroke-dasharray="5 4"/>
+              <text x="890" y="150" font-size="15" font-weight="700" fill="#1b1d21">Prototype</text>
+              <text x="890" y="170" font-size="12" fill="#5d6168">tested &amp;</text>
+              <text x="890" y="185" font-size="12" fill="#5d6168">recommended</text>
+            </g>
+          </g>
+        </svg>
+        <figcaption><b>Figure 2. Narrowing the design space.</b> Each milestone removes options. Scoping
+          ruled out software changes and tire redesign. The specifications set minimums any solution must
+          meet. Concept selection (Term 2) will narrow patch, paint and engraving options to one design
+          to prototype.</figcaption>
+      </figure>
+
+      <!-- EDIT: As Term 2 results come in (concept sketches, scoring matrix, prototype photos,
+           FLIR images), add them here as figures, e.g.
+           <figure class="figure-card" style="margin-top:20px">
+             <img src="images/your-file.jpg" alt="describe the image">
+             <figcaption><b>Figure 3. Title.</b> What it shows and why it matters.</figcaption>
+           </figure> -->
+      <div class="callout" style="margin-top:24px">
+        <b>Next, in Term 2:</b> generate patch, paint and engraving concepts and score them against Kal Tire's
+        weighted requirements, so Kal Tire can select one at Client Meeting #3 (Jan 14). Then we build prototypes,
+        test them with the FLIR A615 on tire cross-sections, iterate, and hand a final recommendation to
+        Kal Tire on March 18.
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ============ TEAM ============ -->
+  <section>
+    <div class="wrap">
+      <span class="eyebrow">Team I14</span>
+      <h2>Our Team</h2>
+      <p>Sam Baines &amp; Noah Doré (Mechanical) · Melvin Jarnagin &amp; Soren Engel (Electrical) ·
+        Karam Hammouda &amp; Nasser Wahbeh (Computer). 
+        In coordination with Kal Tire's Mining Tire Group and our faculty advisor, Dr. Dean Richert.</p>
+      <!-- EDIT: confirm with Kal Tire / your instructor what can be public before publishing
+           (the project is covered by a UBC–Kal Tire NDA). -->
+      <p class="muted" style="font-size:.85rem">Figures adapted from Team I14's Design Brief Report (Nov 26, 2026).</p>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <span>© 2026 Noah Doré · ENGR 499 ePortfolio</span>
+    <span><a href="index.html">About</a> · <a href="reflection.html">Reflection</a></span>
+  </div>
+</footer>
+
+</body>
+</html>

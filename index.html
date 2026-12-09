@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Noah Doré · About Me</title>
+  <meta name="description" content="Noah Doré — 4th-year Mechanical Engineering student at UBC Okanagan. ePortfolio.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="thermal-bar"></div>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html">Noah Doré<span>.</span></a>
+    <nav class="nav">
+      <a href="index.html" aria-current="page">About Me</a>
+      <a href="project.html">Capstone Project</a>
+      <a href="reflection.html">Reflection</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <!-- ============ HERO ============ -->
+  <!-- EDIT: hero background photo is set in css/style.css under .hero-photo -->
+  <section class="hero hero-photo">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">Mechanical Engineering · UBC Okanagan</span>
+        <h1>Bridging technical design experience with real world execution</h1>
+        <p class="lead">
+          I'm a 4th-year Mechanical Engineering student who has spent the last decade turning ideas into
+          reality: from high-voltage battery systems for Formula SAE, to build-ready luxury residential
+          developments, and now a thermal-imaging solution for Kal Tire's mining fleet, I build teams to bring ideas to fruition.
+        </p>
+        <div class="facts">
+          <span class="chip">UBCO BASc Mechanical Eng.</span>
+          <span class="chip">Kelowna, BC</span>
+          <span class="chip">Bilingual (English / French)</span>
+        </div>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="project.html">View my capstone →</a>
+          <a class="btn btn-ghost" href="#contact">Get in touch</a>
+        </div>
+      </div>
+      <!-- EDIT: headshot lives at images/headshot.jpg (square works best). -->
+      <img class="headshot" src="images/headshot.jpg" alt="Portrait of Noah Doré"
+           onerror="this.outerHTML='<div class=&quot;headshot headshot-fallback&quot;>ND</div>'">
+    </div>
+  </section>
+
+  <!-- ============ BIO ============ -->
+  <section>
+    <!-- Standalone opening quote -->
+    <div class="wrap">
+      <blockquote class="pull-quote">
+        <p>My dad sat me in front of a laptop one afternoon and told me, “You're gonna learn CAD today,
+          it'll help you in the long run.” Little did I know my engineering journey had started before
+          I even knew what an engineer was…</p>
+        <p class="pull-quote-kicker">I was twelve.</p>
+      </blockquote>
+    </div>
+    <div class="wrap grid grid-2" style="align-items:start">
+      <div>
+        <span class="eyebrow">Professional bio</span>
+        <h2>From Drafting Table to Race Car</h2>
+        <p>
+          By 15 I was operating like a junior building technologist, creating presentation drawings and assembling permit packages for single & multi-family developments. By 20, I was leading start-to-finish design cycles, managing luxury property developments & negotiating with city council on eight-figure properties. In parallel, a co-op as a junior structural engineer at Efinity Consulting let me consolidate my design knowledge with professional engineering under the BC Building Code.
+        </p>
+        <p>
+          Moving to UBC Okanagan, I stepped into leading the Tractive Battery System sub-team for UBCO Motorsports (FSAE), where I'm currently spearheading the development of our next-generation system. 30% lighter, 40% smaller and built by a team that I couldn't be prouder of, our new system highlights exactly why I do this; building teams to give life to new ideas. In my capstone, I
+          focus on the essence of engineering: turning a client's real-world problem into a clear, measurable scope that a team can design against.
+        </p>
+        <p>
+          <b>What I'm looking for:</b> new opportunities in mechanical design and engineering project delivery where technical work fuels client and stakeholder needs in bringing ideas to fruition. 
+          <!-- EDIT: tailor this sentence to the jobs you're applying for. -->
+        </p>
+      </div>
+      <div class="grid" style="gap:16px">
+        <div class="card">
+          <span class="tag">CAD / BIM</span>
+          <ul class="skill-list">
+            <li>Siemens NX</li>
+            <li>SolidWorks</li>
+            <li>ArchiCAD</li>
+          </ul>
+        </div>
+        <div class="card">
+          <span class="tag">Manufacturing &amp; testing</span>
+          <ul class="skill-list">
+            <li>Additive Manufacturing/Prototyping</li>
+            <li>ASTM Standard Material Testing</li>
+            <li>Machining: lathe, mill, waterjet, CNC</li>
+          </ul>
+        </div>
+        <div class="card">
+          <span class="tag">Media &amp; admin</span>
+          <ul class="skill-list">
+            <li>Adobe Suite (Lightroom Classic, Premiere Pro)</li>
+            <li>Microsoft Suite (Word, Excel, OneDrive)</li>
+            <li>Apple Suite (Pages, Numbers, Keynote)</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PROJECTS ============ -->
+  <section>
+    <div class="wrap">
+      <span class="eyebrow">Selected work</span>
+      <h2>Projects &amp; achievements</h2>
+      <p class="lead">A few projects that show how I work. Start with the capstone.</p>
+      <div class="grid grid-projects" style="margin-top:28px">
+        <a class="card link-card accent" href="project.html">
+          <div class="card-media">
+            <img class="card-img" src="images/capstone.jpg" alt="Kal Tire technicians servicing a mining haul truck tire" loading="lazy">
+            <span class="photo-credit">Photo: Kal Tire</span>
+          </div>
+          <span class="tag">Capstone · 2026–27</span>
+          <h3>Thermal Orientation Marker for Mining Haul Truck Tires</h3>
+          <p class="muted">Building thermal indicators for Kal Tire's TireSight system, reducing downtime for mining division clients and helping improve operator safety.</p>
+          <p><b>Read the project entry →</b></p>
+        </a>
+        <div class="card">
+          <!-- EDIT: upload a photo as images/ev3-battery.jpg (landscape works best) -->
+          <img class="card-img" src="images/ev3-battery.jpg" alt="Siemens NX model of the EV3 tractive battery enclosure in the car frame" loading="lazy"
+               onerror="this.outerHTML='<div class=&quot;card-img card-img-missing&quot;>Add images/ev3-battery.jpg</div>'">
+          <span class="tag">UBCO Motorsports · ongoing</span>
+          <h3>EV3 Gen 2 Tractive Battery Development</h3>
+          <p class="muted">Leading R&amp;D of a 588V tractive battery for FSAE EV 2027 at Michigan
+            International Speedway; 30% less mass, 40% less footprint, and even more potent than its predecessor.</p>
+        </div>
+        <div class="card">
+          <!-- EDIT: upload a photo as images/ev1-segments.jpg (landscape works best) -->
+          <img class="card-img" style="object-position:50% 58%" src="images/ev1-segments.jpg" alt="EV1 CF-Nylon tractive battery segments" loading="lazy"
+               onerror="this.outerHTML='<div class=&quot;card-img card-img-missing&quot;>Add images/ev1-segments.jpg</div>'">
+          <span class="tag">UBCO Motorsports · 2025–26</span>
+          <h3>EV1 Tractive Segment Manufacturing</h3>
+          <p class="muted">Led manufacturing of 8 CF-Nylon battery segments protecting 84x 18650 cells from
+            40G loads, with ASTM testing of sponsor materials at elevated temperature.</p>
+        </div>
+        <a class="card link-card" href="https://www.doredesign.ca" target="_blank" rel="noopener">
+          <!-- EDIT: upload a photo as images/silverglen.jpg (landscape works best) -->
+          <img class="card-img" src="images/silverglen.jpg" alt="Silverglen Drive lake home" loading="lazy"
+               onerror="this.outerHTML='<div class=&quot;card-img card-img-missing&quot;>Add images/silverglen.jpg</div>'">
+          <span class="tag">Doré Design &amp; Development</span>
+          <h3>Silverglen Drive Lake Home</h3>
+          <p class="muted">Lead designer &amp; PM on an $8.2M, 11,100 sq. ft. waterfront development,
+            coordinating geotechnical, structural, mechanical &amp; electrical engineers.</p>
+          <p><b>Visit doredesign.ca ↗</b></p>
+        </a>
+      </div>
+      <!-- EDIT: add links to your personal site, GitHub or LinkedIn here. -->
+    </div>
+  </section>
+
+  <!-- ============ INTERESTS ============ -->
+  <section>
+    <div class="wrap">
+      <span class="eyebrow">Beyond engineering</span>
+      <h2>What keeps me curious</h2>
+      <p class="lead">Most of what I care about involves machines, mountains or a camera... or some mix of the three.</p>
+      <div class="grid grid-4" style="margin-top:28px">
+        <div class="card"><h3>Mountain biking</h3><p class="muted">Former Enduro &amp; DH racer with Blueprint Athlete Development (BC Cup, CNES, select EWS events).</p></div>
+        <div class="card"><h3>Skiing</h3><p class="muted">Backcountry and big-mountain skier, always looking for deeper turns and bigger lines.</p></div>
+        <div class="card"><h3>4x4 travel</h3><p class="muted">Exploring Canada's oldest backcountry trails, breaking parts and gifting wrenches projectile motion along the way.</p></div>
+        <div class="card"><h3>Photography</h3><p class="muted">Owner of Doré Photography since 2019. Featured on TSN and CTV, capturing action sports for the likes of BC Wheelchair Sports, IWRF and Special Olympics Canada.</p>
+          <a class="tag tag-link" href="https://noahdore.com" target="_blank" rel="noopener">noahdore.com ↗</a></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT ============ -->
+  <section id="contact">
+    <div class="wrap">
+      <div class="contact-band">
+        <div>
+          <h2>Let's talk</h2>
+          <p>Hiring for mechanical design, project engineering or something in between? I'd like to hear from you.</p>
+        </div>
+        <div class="btn-row" style="margin:0">
+          <!-- EDIT: update contact links. Add your LinkedIn URL. -->
+          <a class="btn btn-primary" href="mailto:noah_dore@icloud.com">Email me</a>
+          <!-- <a class="btn btn-ghost" href="https://www.linkedin.com/in/YOUR-HANDLE" target="_blank" rel="noopener">LinkedIn</a> -->
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <span>© 2026 Noah Doré · ENGR 499 ePortfolio</span>
+    <span>UBC Okanagan · School of Engineering</span>
+  </div>
+</footer>
+
+</body>
+</html>
